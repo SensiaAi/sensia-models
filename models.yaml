@@ -1,0 +1,12 @@
+# Sensia v1.0 model families registry (template — set exact model IDs per deployment)
+organization: SensiaAi
+families:
+  qwen:     { model_id_env: QWEN_MODEL_ID,     status: registered }
+  llama:    { model_id_env: LLAMA_MODEL_ID,    status: registered }
+  mistral:  { model_id_env: MISTRAL_MODEL_ID,  status: registered }
+  gemma:    { model_id_env: GEMMA_MODEL_ID,    status: registered }
+  deepseek: { model_id_env: DEEPSEEK_MODEL_ID, status: registered }
+  phi:      { model_id_env: PHI_MODEL_ID,      status: registered }
+serving:
+  base_url_env: SENSIA_BASE_URL
+  api_key_env: SENSIA_API_KEY
